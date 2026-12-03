@@ -5,6 +5,7 @@ CS PhD student at the University of Texas at Dallas. My research focuses on LLM 
 #### Open Source
 
 - **[diffsect](https://github.com/danielkadosh10/diffsect)**: `git bisect` for hunks. Parallel delta debugging in isolated git worktrees with a stdio MCP server for coding agents (Rust).
+- **[testguard](https://github.com/danielkadosh10/testguard)**: Catch AI test slop and reward hacking in PRs via F2P vacuous checks, diff scoped mutation testing, and AST linting (Python, GitHub Action, MCP).
 
 #### Research
 
